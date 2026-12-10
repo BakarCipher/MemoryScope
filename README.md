@@ -4,17 +4,14 @@ BakarCipher MemoryScope is a web application for authorized memory forensics and
 
 ## 🖥️ Application Preview
 
-<p align="center">
-  <img src="docs/screenshots/application-preview.png" alt="BakarCipher MemoryScope Application Preview" width="100%">
-</p>
+![BakarCipher MemoryScope Application Preview](./application-preview.png)
 
-<p align="center">
-  <strong>Every byte tells a story.</strong>
-  <br>
-  <em>Digital Evidence. Clearer Answers.</em>
-</p>
+**Every byte tells a story.**
+
+*Digital Evidence. Clearer Answers.*
 
 ---
+
 
 ## Features
 
