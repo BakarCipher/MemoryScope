@@ -2,6 +2,20 @@
 
 BakarCipher MemoryScope is a web application for authorized memory forensics and static artifact investigation. It organizes cases, memory images, forensic results, evidence records, and reports in one workspace.
 
+## 🖥️ Application Preview
+
+<p align="center">
+  <img src="docs/screenshots/application-preview.png" alt="BakarCipher MemoryScope Application Preview" width="100%">
+</p>
+
+<p align="center">
+  <strong>Every byte tells a story.</strong>
+  <br>
+  <em>Digital Evidence. Clearer Answers.</em>
+</p>
+
+---
+
 ## Features
 
 - Create and archive cases, assign investigators, and control access by role.
@@ -83,9 +97,10 @@ For frontend development, start Uvicorn on port 8000 and run `npm run dev` in `f
 5. Record custody and export findings. Treat indicators as leads that require analyst review.
 
 The synthetic tests cover API access, evidence handling, YARA, reporting, and Volatility's handling of incompatible input. Genuine Windows memory extraction and the full PostgreSQL/Redis/SMTP deployment remain unverified. Run `python -m pytest backend/tests -q` with the virtual environment's Python and `npm run build` inside `frontend/`.
-## 🖥️ Application Preview
 
+---
 
 ## Developer
 
 **Created by [BakarCipher](https://www.linkedin.com/in/bakarcipher/)**
+
