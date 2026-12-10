@@ -85,15 +85,6 @@ For frontend development, start Uvicorn on port 8000 and run `npm run dev` in `f
 The synthetic tests cover API access, evidence handling, YARA, reporting, and Volatility's handling of incompatible input. Genuine Windows memory extraction and the full PostgreSQL/Redis/SMTP deployment remain unverified. Run `python -m pytest backend/tests -q` with the virtual environment's Python and `npm run build` inside `frontend/`.
 ## 🖥️ Application Preview
 
-<p align="center">
-  <img src="docs/screenshots/dashboard.png" alt="MemoryScope Dashboard" width="100%">
-</p>
-
-<p align="center">
-  <em>MemoryScope — Memory Forensics and Digital Investigation Platform</em>
-</p>
-
----
 
 ## Developer
 
